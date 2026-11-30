@@ -9,7 +9,7 @@
 | Author | Yash Niravkumar Patel |
 | Author | Jay Barot |
 | Author | Smit Panchal |
-| Author | Devendra Suther |
+| Author | Devendra Suthar |
 
 A small UEBA (User and Entity Behavior Analytics) investigation assistant for SOC analysts. It reads
 **synthetic** login/access logs for 100 accounts, learns each account's normal behaviour, scores unusual
@@ -168,7 +168,7 @@ Each member owns one module and can explain it end to end.
 
 | Member | Role | Module(s) owned |
 |---|---|---|
-| Devendra Suther | Data Lead | `src/generate_data.py`, `src/ingest.py`, `docs/data_card.md` |
+| Devendra Suthar | Data Lead | `src/generate_data.py`, `src/ingest.py`, `docs/data_card.md` |
 | Yash Baksheshkumar Patel | AI/RAG Lead | `src/features.py`, `src/scoring.py` (incl. MITRE/NIST mapping), `src/detector.py`, `src/policy_retrieval.py`, `src/evaluate.py` |
 | Smit Panchal | Agent Lead | `src/agent.py` (tools, prompts, structured output, validator), `policies/SYNTHETIC_POLICY.md` |
 | Yash Niravkumar Patel | App/Deployment Lead | `app.py` (Gradio dashboard), `Dockerfile`, screenshots, setup guide |
